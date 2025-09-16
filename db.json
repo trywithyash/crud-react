@@ -1,0 +1,32 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "EmpId": 1,
+      "name": "Johnny Ding",
+      "email": "john@example.com",
+      "position": "Frontend Dev"
+    },
+    {
+      "id": "cf9c",
+      "EmpId": "28",
+      "name": "kadssndc",
+      "email": "knda@g.com",
+      "position": "cdkn"
+    },
+    {
+      "id": "4da8",
+      "EmpId": "22",
+      "name": "kndf",
+      "email": "a@g.com",
+      "position": "dknk"
+    },
+    {
+      "EmpId": "ELKFN",
+      "name": "DSD,MVKN@",
+      "email": "KVN@f.in",
+      "position": "dfk",
+      "id": "5002"
+    }
+  ]
+}
